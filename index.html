@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Period Health Survey</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="survey">
+    <div class="intro" id="intro">
+      <header class="survey__header">
+        <h1>Period Health Survey</h1>
+        <p class="survey__purpose">Share your experiences to help us understand how diet and lifestyle affect menstrual health. Your responses are anonymous.</p>
+      </header>
+      <button type="button" id="beginBtn" class="btn btn--primary">
+        Begin Survey
+      </button>
+    </div>
+
+    <section class="survey__container" id="surveyContainer" style="display: none;">
+      <!-- Pages will be injected here -->
+    </section>
+
+    <nav class="survey__nav" style="display: none;">
+      <button type="button" id="prevBtn" class="btn btn--secondary" disabled>
+        ← Previous
+      </button>
+      <button type="button" id="nextBtn" class="btn btn--primary">
+        Next →
+      </button>
+    </nav>
+
+    <footer class="survey__footer" style="display: none;">
+      <p class="survey__progress" id="progressText">Page 1 of 5</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
